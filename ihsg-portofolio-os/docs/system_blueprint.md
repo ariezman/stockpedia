@@ -1,0 +1,37 @@
+VISION
+
+↓
+
+BUSINESS RULES
+
+↓
+
+DATA MODEL
+
+↓
+
+ENGINE
+
+↓
+
+DATABASE
+
+↓
+
+BACKEND
+
+↓
+
+FRONTEND
+
+↓
+
+AI
+
+↓
+
+AUTOMATION
+
+↓
+
+SAAS
